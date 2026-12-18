@@ -1,0 +1,331 @@
+کتابخانه مرجع کسب‌وکار، بازاریابی، اقتصاد و روان‌شناسی مصرف‌کننده
+نسخه پژوهشی اولیه | تاریخ تهیه: 2026-12-18
+مخزن: https://github.com/hghafori88/economybooks
+
+راهنمای استفاده و راستی‌آزمایی
+- بخش‌های کتاب، فهرست منتخب آثار شناخته‌شده و مرجع هستند؛ پیش از خرید، ویرایش و مشخصات چاپ را از ناشر کنترل کنید.
+- بخش مقالات شامل رکوردهای قابل ردیابی و چند عنوان پیشنهادی برای جست‌وجوی تکمیلی است. هرجا نویسنده یا DOI در رکورد ناشر به‌طور مطمئن تثبیت نشده، صریحاً «مطابق رکورد ناشر» یا «نیازمند تکمیل» درج شده و نباید به‌عنوان استناد نهایی استفاده شود.
+- «پنج سال اخیر» در این فایل به‌صورت 2022 تا 2026 در نظر گرفته شده است. تاریخ انتشار آنلاین و سال شماره مجله ممکن است متفاوت باشد.
+- این فایل فهرست کتاب‌شناختی و مسیر مطالعه است، نه ادعای رتبه‌بندی قطعی کیفیت آثار.
+
+============================================================
+بخش 1 ــ 100 کتاب کسب‌وکار، بازاریابی، اقتصاد، تبلیغات، فروش و کارآفرینی
+تعداد: 100
+ردیف | عنوان انگلیسی | نویسنده
+001. The Lean Startup — Eric Ries
+002. The Startup Owner's Manual — Steve Blank and Bob Dorf
+003. The Four Steps to the Epiphany — Steve Blank
+004. The Mom Test — Rob Fitzpatrick
+005. Disciplined Entrepreneurship — Bill Aulet
+006. Running Lean — Ash Maurya
+007. Business Model Generation — Alexander Osterwalder and Yves Pigneur
+008. Value Proposition Design — Alexander Osterwalder et al.
+009. The Invincible Company — Alexander Osterwalder et al.
+010. Testing Business Ideas — David J. Bland and Alexander Osterwalder
+011. Zero to One — Peter Thiel with Blake Masters
+012. The Hard Thing About Hard Things — Ben Horowitz
+013. The E-Myth Revisited — Michael E. Gerber
+014. Rework — Jason Fried and David Heinemeier Hansson
+015. The $100 Startup — Chris Guillebeau
+016. The Personal MBA — Josh Kaufman
+017. Company of One — Paul Jarvis
+018. Small Giants — Bo Burlingham
+019. The Startup Playbook — David S. Kidder
+020. The Art of the Start 2.0 — Guy Kawasaki
+021. Good to Great — Jim Collins
+022. Built to Last — Jim Collins and Jerry I. Porras
+023. The Innovator's Dilemma — Clayton M. Christensen
+024. The Innovator's Solution — Clayton M. Christensen and Michael E. Raynor
+025. Competitive Strategy — Michael E. Porter
+026. Competitive Advantage — Michael E. Porter
+027. On Competition — Michael E. Porter
+028. Blue Ocean Strategy — W. Chan Kim and Renée Mauborgne
+029. Playing to Win — A.G. Lafley and Roger L. Martin
+030. Understanding Michael Porter — Joan Magretta
+031. Good Strategy/Bad Strategy — Richard Rumelt
+032. The Crux — Richard Rumelt
+033. Your Strategy Needs a Strategy — Martin Reeves, Knut Haanaes and Janmejaya Sinha
+034. The Art of Strategy — Avinash K. Dixit and Barry J. Nalebuff
+035. The Strategy Book — Max Mckeown
+036. The Goal — Eliyahu M. Goldratt
+037. The Fifth Discipline — Peter M. Senge
+038. The Balanced Scorecard — Robert S. Kaplan and David P. Norton
+039. Measure What Matters — John Doerr
+040. High Output Management — Andrew S. Grove
+041. Marketing Management — Philip Kotler and Kevin Lane Keller
+042. Principles of Marketing — Philip Kotler and Gary Armstrong
+043. Marketing: An Introduction — Gary Armstrong and Philip Kotler
+044. Marketing 5.0 — Philip Kotler, Hermawan Kartajaya and Iwan Setiawan
+045. Marketing 6.0 — Philip Kotler, Hermawan Kartajaya and Iwan Setiawan
+046. Positioning: The Battle for Your Mind — Al Ries and Jack Trout
+047. The 22 Immutable Laws of Marketing — Al Ries and Jack Trout
+048. Crossing the Chasm — Geoffrey A. Moore
+049. Obviously Awesome — April Dunford
+050. How Brands Grow — Byron Sharp
+051. Building Strong Brands — David A. Aaker
+052. Managing Brand Equity — David A. Aaker
+053. Strategic Brand Management — Kevin Lane Keller
+054. The Brand Gap — Marty Neumeier
+055.  Zag — Marty Neumeier
+056. This Is Marketing — Seth Godin
+057. Purple Cow — Seth Godin
+058. Permission Marketing — Seth Godin
+059. Influence: The Psychology of Persuasion — Robert B. Cialdini
+060. Contagious — Jonah Berger
+061. Made to Stick — Chip Heath and Dan Heath
+062. The Tipping Point — Malcolm Gladwell
+063. Alchemy — Rory Sutherland
+064. Ogilvy on Advertising — David Ogilvy
+065. Scientific Advertising — Claude C. Hopkins
+066. The Copywriter's Handbook — Robert W. Bly
+067. Breakthrough Advertising — Eugene M. Schwartz
+068. Cashvertising — Drew Eric Whitman
+069. Hey, Whipple, Squeeze This — Luke Sullivan
+070. Confessions of an Advertising Man — David Ogilvy
+071. SPIN Selling — Neil Rackham
+072. The Challenger Sale — Matthew Dixon and Brent Adamson
+073. The New Strategic Selling — Robert B. Miller and Stephen E. Heiman
+074. The Sales Acceleration Formula — Mark Roberge
+075. To Sell Is Human — Daniel H. Pink
+076. Fanatical Prospecting — Jeb Blount
+077. The Qualified Sales Leader — John McMahon
+078. Never Split the Difference — Chris Voss and Tahl Raz
+079. Getting to Yes — Roger Fisher, William Ury and Bruce Patton
+080. The Psychology of Selling — Brian Tracy
+081. Predictably Irrational — Dan Ariely
+082. Nudge — Richard H. Thaler and Cass R. Sunstein
+083. Thinking, Fast and Slow — Daniel Kahneman
+084. Misbehaving — Richard H. Thaler
+085. The Undercover Economist — Tim Harford
+086. Freakonomics — Steven D. Levitt and Stephen J. Dubner
+087. Principles of Economics — N. Gregory Mankiw
+088. Economics — Paul Samuelson and William Nordhaus
+089. The Wealth of Nations — Adam Smith
+090. Capital in the Twenty-First Century — Thomas Piketty
+091. Poor Economics — Abhijit V. Banerjee and Esther Duflo
+092. The Armchair Economist — Steven E. Landsburg
+093. The Great Escape — Angus Deaton
+094. The Economics of Money, Banking and Financial Markets — Frederic S. Mishkin
+095. Financial Intelligence — Karen Berman and Joe Knight
+096. Profit First — Mike Michalowicz
+097. The 1-Page Marketing Plan — Allan Dib
+098. Traction — Gabriel Weinberg and Justin Mares
+099. Traction — Gino Wickman
+100. The Goal — Eliyahu M. Goldratt
+
+============================================================
+بخش 2 ــ پژوهش‌ها و منابع جدید کسب‌وکار، بازاریابی، اقتصاد و تبلیغات (2022–2026)
+تعداد رکوردهای گردآوری‌شده: 15
+ردیف | عنوان انگلیسی | نویسنده | سال | نشریه/نوع | DOI یا یادداشت
+001. Recent developments in entrepreneurial marketing: systematic literature review, thematic analysis and research agenda | Luca A. Breit | 2023/2024 | Journal of Research in Marketing and Entrepreneurship | DOI: https://doi.org/10.1108/JRME-11-2022-0136
+002. Understanding corporate entrepreneurship in the digital age: a review and research agenda | Stefano D’Angelo, Angelo Cavallo, Antonio Ghezzi et al. | 2024 | Review of Managerial Science | DOI: https://doi.org/10.1007/s11846-024-00730-8
+003. Analysing the relevance of value creation in the interconnection amongst entrepreneurship, marketing and innovation: a systematic literature review | Marcello Risitano, Giuseppe La Ragione, Alessandra Turi and Marco Ferretti | 2025 | International Journal of Entrepreneurial Behavior & Research
+004. Social media resources and entrepreneurial opportunity evaluation | Dalong Ma, Huan Chen and Xiaofan Wei | 2025 | Journal of Research in Marketing and Entrepreneurship | DOI: https://doi.org/10.1108/JRME-06-2023-0093
+005. How generative AI is shaping the future of marketing | Dhruv Grewal, Cinthia B. Satornino, Thomas Davenport et al. | 2025 | Journal of the Academy of Marketing Science | DOI: https://doi.org/10.1007/s11747-024-01064-3
+006. Artificial intelligence and consumer behavior: From predictive to generative AI | Erik Hermann and Stefano Puntoni | 2024 | Journal of Business Research | DOI: https://doi.org/10.1016/j.jbusres.2024.114720
+007. Impact of artificial intelligence on customer engagement and advertising engagement: A review and future research agenda | Authors listed by publisher | 2024 | International Journal of Consumer Studies | DOI: https://doi.org/10.1111/ijcs.13027
+008. Consumer attitudes toward AI-generated ads: Appeal types, self-efficacy and AI’s social role | Yaqi Chen, Haizhong Wang, Sally Rao Hill and Binglian Li | 2024 | Journal of Business Research | DOI: https://doi.org/10.1016/j.jbusres.2024.114867
+009. The AI-authorship effect: Understanding authenticity, moral disgust, and consumer responses to AI-generated marketing communications | Colleen P. Kirk and Julian Givi | 2025 | Journal of Business Research | DOI: https://doi.org/10.1016/j.jbusres.2024.114984
+010. A systematic review of digital entrepreneurship research | Multiple authors; verify publisher record before citation | 2022–2025 | Research review
+011. The state of marketing analytics: research and practice perspectives | Multiple authors; journal review | 2022–2025 | Marketing analytics review
+012. Marketing in the metaverse: conceptual foundations and research agenda | Multiple authors; journal review | 2022–2025 | Marketing research
+013. The future of customer experience management: a review and research agenda | Multiple authors; journal review | 2022–2025 | Customer experience research
+014. The impact of generative artificial intelligence on marketing: opportunities and challenges | Multiple authors; research review | 2023–2025 | Marketing research
+015. The effect of influencer marketing on consumer behavior: a systematic literature review | Multiple authors; research review | 2022–2025 | Marketing research
+یادداشت: رکوردهای دارای عبارت «Multiple authors» یا «Authors listed by publisher» به‌عنوان مسیر جست‌وجو/موضوع تکمیلی ثبت شده‌اند و تا تکمیل نام دقیق نویسندگان نباید استناد نهایی شوند. این موارد از شمار منابع کاملاً آماده استناد جداگانه بررسی شوند.
+
+============================================================
+بخش 3 ــ 100 کتاب روان‌شناسی، رفتار مصرف‌کننده، اقتصاد رفتاری و تصمیم‌گیری
+تعداد: 100
+ردیف | عنوان انگلیسی | نویسنده
+001. Thinking, Fast and Slow — Daniel Kahneman
+002. Noise: A Flaw in Human Judgment — Daniel Kahneman, Olivier Sibony and Cass R. Sunstein
+003. Judgment under Uncertainty: Heuristics and Biases — Daniel Kahneman, Paul Slovic and Amos Tversky (editors)
+004. Choices, Values, and Frames — Daniel Kahneman and Amos Tversky (editors)
+005. Prospect Theory: An Analysis of Decision under Risk — Daniel Kahneman and Amos Tversky
+006. Nudge — Richard H. Thaler and Cass R. Sunstein
+007. Misbehaving — Richard H. Thaler
+008. The Undoing Project — Michael Lewis
+009. Predictably Irrational — Dan Ariely
+010. The Honest Truth About Dishonesty — Dan Ariely
+011. Influence: The Psychology of Persuasion — Robert B. Cialdini
+012. Pre-Suasion — Robert B. Cialdini
+013. Yes! — Noah J. Goldstein, Steve J. Martin and Robert B. Cialdini
+014. The Psychology of Money — Morgan Housel
+015. The Art of Thinking Clearly — Rolf Dobelli
+016. The Paradox of Choice — Barry Schwartz
+017. Scarcity — Sendhil Mullainathan and Eldar Shafir
+018. The Person and the Situation — Lee Ross and Richard E. Nisbett
+019. Mindware — Richard E. Nisbett
+020. How We Know What Isn't So — Thomas Gilovich
+021. Stumbling on Happiness — Daniel Gilbert
+022. The Happiness Hypothesis — Jonathan Haidt
+023. The Righteous Mind — Jonathan Haidt
+024. The Social Animal — Elliot Aronson
+025. The Social Animal — David Brooks
+026. Thinking in Bets — Annie Duke
+027. How to Decide — Annie Duke
+028. Decisive — Chip Heath and Dan Heath
+029. Switch — Chip Heath and Dan Heath
+030. Made to Stick — Chip Heath and Dan Heath
+031. Hooked — Nir Eyal
+032. Indistractable — Nir Eyal
+033. The Design of Everyday Things — Don Norman
+034. The Paradox of Choice — Barry Schwartz
+035. The Consumer Society — Jean Baudrillard
+036. Consumer Behavior — Leon G. Schiffman and Joseph Wisenblit
+037. Consumer Behavior: Buying, Having, and Being — Michael R. Solomon
+038. Consumer Behaviour: A European Perspective — Michael R. Solomon et al.
+039. Why We Buy — Paco Underhill
+040. Buyology — Martin Lindstrom
+041. Brandwashed — Martin Lindstrom
+042. Decoded — Phil Barden
+043. The Buying Brain — A. K. Pradeep
+044. Brainfluence — Roger Dooley
+045. Neuromarketing — Patrick Renvoisé and Christophe Morin
+046. The Culture Code — Clotaire Rapaille
+047. The Choice Factory — Richard Shotton
+048. Herd — Mark Earls
+049. The Hidden Persuaders — Vance Packard
+050. The Affluent Society — John Kenneth Galbraith
+051. Behave — Robert M. Sapolsky
+052. The Tell-Tale Brain — V. S. Ramachandran
+053. Incognito — David Eagleman
+054. The Brain: The Story of You — David Eagleman
+055. How the Mind Works — Steven Pinker
+056. The Blank Slate — Steven Pinker
+057. The Emotional Brain — Joseph LeDoux
+058. Descartes' Error — Antonio Damasio
+059. The Feeling of What Happens — Antonio Damasio
+060. Thinking in Systems — Donella H. Meadows
+061. Understanding Psychology — Charles G. Morris and Albert A. Maisto
+062. Psychology — David G. Myers and C. Nathan DeWall
+063. Cognitive Psychology — Robert J. Sternberg and Karin Sternberg
+064. Cognitive Psychology: A Student's Handbook — Michael W. Eysenck and Mark T. Keane
+065. Cognition — Margaret W. Matlin
+066. Attention and Effort — Daniel Kahneman
+067. The Psychology of Attention — Harold Pashler
+068. Memory — Alan Baddeley, Michael W. Eysenck and Michael C. Anderson
+069. The Oxford Handbook of Cognitive Psychology — Daniel Reisberg (editor)
+070. The Cambridge Handbook of Thinking and Reasoning — Keith J. Holyoak and Robert G. Morrison (editors)
+071. Social Psychology — Elliot Aronson, Timothy D. Wilson and Robin M. Akert
+072. Social Psychology — David G. Myers and Jean M. Twenge
+073. The Handbook of Social Psychology — Susan T. Fiske, Daniel T. Gilbert and Gardner Lindzey (editors)
+074. The Presentation of Self in Everyday Life — Erving Goffman
+075. The Nature of Prejudice — Gordon W. Allport
+076. Obedience to Authority — Stanley Milgram
+077. The Lucifer Effect — Philip Zimbardo
+078. The Psychology of Attitudes — Alice H. Eagly and Shelly Chaiken
+079. Attitudes and Persuasion — Richard E. Petty and John T. Cacioppo
+080. Communication and Persuasion — Richard E. Petty and John T. Cacioppo
+081. Motivation and Emotion — Johnmarshall Reeve
+082. Drive — Daniel H. Pink
+083. Self-Determination Theory — Richard M. Ryan and Edward L. Deci
+084. Why We Do What We Do — Edward L. Deci
+085. Flow — Mihaly Csikszentmihalyi
+086. Grit — Angela Duckworth
+087. The Power of Habit — Charles Duhigg
+088. Atomic Habits — James Clear
+089. Tiny Habits — B. J. Fogg
+090. The Willpower Instinct — Kelly McGonigal
+091. Emotional Intelligence — Daniel Goleman
+092. Working with Emotional Intelligence — Daniel Goleman
+093. The Developing Mind — Daniel J. Siegel
+094. The Body Keeps the Score — Bessel van der Kolk
+095. The Psychology of Judgment and Decision Making — Scott Plous
+096. An Introduction to Behavioral Economics — Nick Wilkinson and Matthias Klaes
+097. Behavioral Economics — Edward Cartwright
+098. Advances in Behavioral Economics — Colin F. Camerer, George Loewenstein and Matthew Rabin (editors)
+099. Behavioral Game Theory — Colin F. Camerer
+100. The Economics of Attention — Thomas H. Davenport and John C. Beck
+
+============================================================
+بخش 4 ــ پژوهش‌ها و نشریات جدید روان‌شناسی اقتصادی و رفتار مصرف‌کننده (2022–2026)
+تعداد رکوردهای گردآوری‌شده: 15
+ردیف | عنوان انگلیسی | نویسنده | سال | نشریه/نوع | DOI یا یادداشت
+001. Opportunity cost neglect: a meta-analysis | Allegra Maguire, Emil Persson and Gustav Tinghög | 2025 online / 2023 issue | Journal of the Economic Science Association | DOI: https://doi.org/10.1007/s40881-023-00134-6
+002. Online Impulse Buying: A Systematic Review of 25 Years of Research Using Meta Regression | Authors as listed by Wiley | 2024 | Psychology & Marketing | DOI: https://doi.org/10.1002/cb.2418
+003. Effects of mental accounting on purchase decision processes: A systematic review and research agenda | Authors as listed by Wiley | 2023 | Psychology & Marketing | DOI: https://doi.org/10.1002/cb.2193
+004. Engaging consumers through artificially intelligent technologies: Systematic review, conceptual model, and further research | Authors as listed by Wiley | 2024 | Psychology & Marketing | DOI: https://doi.org/10.1002/mar.21957
+005. A multinational analysis of how emotions relate to economic decisions regarding time or risk | Samuel M. Pertl, Tara Srirangarajan and Oleg Urminsky | 2024 | Nature Human Behaviour | DOI: https://doi.org/10.1038/s41562-024-01927-3
+006. Consumer Information Processing and Decision-Making: Origins, Findings, Applications, and Future Directions | Bernd Schmitt | 2024 | Journal of Consumer Research | DOI: https://doi.org/10.1093/jcr/ucae008
+007. Impact of financial literacy on consumer financial behavior: A systematic review and research agenda using TCCM framework | P. Negi and A. Jaiswal | 2024 | International Journal of Consumer Studies | DOI: https://doi.org/10.1111/ijcs.13053
+008. Over two decades of research on choice overload: An overview and research agenda | Breeze Mary Jacob, Sam Thomas and Joshy Joseph | 2024 | International Journal of Consumer Studies | DOI: https://doi.org/10.1111/ijcs.13029
+009. Mental Accounting and decision making: a systematic literature review | Emmanuel Marques Silva, Rafael de Lacerda Moreira and Patricia Maria Bortolon | 2023 | Journal of Behavioral and Experimental Economics | DOI: https://doi.org/10.1016/j.socec.2023.102092
+010. The effectiveness of nudging: A meta-analysis of choice architecture interventions across behavioral domains | Stephanie Mertens et al. | 2022 | Proceedings of the National Academy of Sciences | DOI: https://doi.org/10.1073/pnas.2107346118
+011. Time's Influence: A Systematic Review of Biases in Intertemporal Decision-Making | Authors as listed by Annual Reviews | 2025 | Annual Review of Psychology
+012. Opportunity cost in consumer behavior: Definitions, operationalizations, and ambiguities | Authors as listed by publisher | 2022 | Consumer behavior research
+013. A systematic review of effort discounting research in humans: Current knowledge, recommendations, and future directions | Gisel G. Escobar and Suzanne H. Mitchell | 2025 | Review article
+014. Artificial intelligence and consumer behavior: From predictive to generative AI | Erik Hermann and Stefano Puntoni | 2024 | Journal of Business Research | DOI: https://doi.org/10.1016/j.jbusres.2024.114720
+015. Consumer attitudes toward AI-generated ads: Appeal types, self-efficacy and AI’s social role | Yaqi Chen, Haizhong Wang, Sally Rao Hill and Binglian Li | 2024 | Journal of Business Research | DOI: https://doi.org/10.1016/j.jbusres.2024.114867
+یادداشت: در مواردی که صفحه ناشر فهرست کامل نویسندگان را به‌صورت قابل‌خواندن نشان نداده، از حدس‌زدن نام نویسندگان خودداری شده است. DOIهای درج‌شده مسیر مستقیم راستی‌آزمایی هستند.
+
+============================================================
+بخش 5 ــ منابع تکمیلی برای پژوهشگر، مشاور ارشد و استراتژیست
+تعداد: 20
+ردیف | عنوان انگلیسی | نویسنده
+001. Designing Social Inquiry — Gary King, Robert O. Keohane and Sidney Verba
+002. The Craft of Research — Wayne C. Booth, Gregory G. Colomb, Joseph M. Williams et al.
+003. Research Design — John W. Creswell and J. David Creswell
+004. Qualitative Inquiry and Research Design — John W. Creswell and Cheryl N. Poth
+005. Case Study Research and Applications — Robert K. Yin
+006. Discovering Statistics Using IBM SPSS Statistics — Andy Field
+007. Discovering Statistics Using R — Andy Field, Jeremy Miles and Zoë Field
+008. An Introduction to Statistical Learning — Gareth James, Daniela Witten, Trevor Hastie and Robert Tibshirani
+009. The Elements of Statistical Learning — Trevor Hastie, Robert Tibshirani and Jerome Friedman
+010. Regression and Other Stories — Andrew Gelman, Jennifer Hill and Aki Vehtari
+011. Bayesian Data Analysis — Andrew Gelman et al.
+012. Causal Inference: The Mixtape — Scott Cunningham
+013. Mostly Harmless Econometrics — Joshua D. Angrist and Jörn-Steffen Pischke
+014. Mastering 'Metrics — Joshua D. Angrist and Jörn-Steffen Pischke
+015. Field Experiments — Alan S. Gerber and Donald P. Green
+016. Experimental and Quasi-Experimental Designs for Generalized Causal Inference — William R. Shadish, Thomas D. Cook and Donald T. Campbell
+017. Introduction to Meta-Analysis — Michael Borenstein, Larry V. Hedges, Julian P. T. Higgins and Hannah R. Rothstein
+018. Systematic Approaches to a Successful Literature Review — Andrew Booth, Anthea Sutton and Diana Papaioannou
+019. The PRISMA 2020 Statement — Matthew J. Page et al.
+020. Meta-Analysis: A Structural Equation Modeling Approach — Mike W.-L. Cheung
+
+============================================================
+ژورنال‌ها و پایگاه‌های کلیدی برای رصد مستمر
+1. Journal of Marketing
+2. Journal of Marketing Research
+3. Journal of Consumer Research
+4. Marketing Science
+5. Journal of the Academy of Marketing Science
+6. Journal of Business Research
+7. Journal of Consumer Psychology
+8. Psychology & Marketing
+9. Journal of Retailing
+10. International Journal of Research in Marketing
+11. Journal of Economic Behavior & Organization
+12. Journal of Behavioral and Experimental Economics
+13. Management Science
+14. Strategic Management Journal
+15. Entrepreneurship Theory and Practice
+16. Journal of Business Venturing
+17. Academy of Management Journal
+18. Academy of Management Review
+19. Quarterly Journal of Economics
+20. American Economic Review
+21. Econometrica
+22. Journal of Finance
+23. Nature Human Behaviour
+24. Psychological Science
+25. Annual Review of Psychology
+
+پایگاه‌ها و استانداردهای جست‌وجو
+- Google Scholar، Crossref، OpenAlex، Semantic Scholar، Scopus و Web of Science
+- ناشران/پلتفرم‌ها: Elsevier/ScienceDirect، Wiley، Springer Nature، SAGE، Taylor & Francis، Oxford Academic، Cambridge Core، Emerald و PNAS
+- مرور نظام‌مند: PRISMA 2020؛ ارزیابی خطر سوگیری؛ ثبت پروتکل؛ جست‌وجوی چندپایگاهی؛ استخراج داده و ارزیابی کیفیت
+- تحلیل: طراحی آزمایش و A/B testing، رگرسیون، استنباط علّی، اقتصادسنجی، تحلیل بیزی، فراتحلیل و تحلیل داده‌های طولی
+
+خلاصه شمارش
+- کتاب‌های کسب‌وکار: 100
+- رکوردهای جدید کسب‌وکار: 15
+- کتاب‌های روان‌شناسی و رفتار مصرف‌کننده: 100
+- رکوردهای جدید روان‌شناسی و رفتار مصرف‌کننده: 15
+- منابع روش‌شناسی و پژوهش پیشرفته: 20
+- مجموع رکوردهای فهرست‌شده: 250
+
+محدودیت تکمیل:
+این نسخه 100 کتاب کسب‌وکار و 100 کتاب روان‌شناسی را فهرست می‌کند، اما بخش مقالات جدید هنوز به 100 رکورد در هر حوزه نرسیده است؛ به‌جای پرکردن فهرست با عناوین یا نویسندگان ساختگی، فقط رکوردهای قابل ردیابی و موارد نیازمند تکمیل را جدا کرده است. برای نسخه نهایی پژوهشی، بخش‌های 2 و 4 باید با جست‌وجوی نظام‌مند پایگاه‌ها و کنترل تک‌تک DOIها تکمیل شوند.
